@@ -2037,17 +2037,17 @@
       "description": "Learn how to sell property in India as an NRI, navigate taxes and legal paperwork, open an NRO account, and transfer sale proceeds abroad.",
       "mobile": {
         "descriptions": [
-          "Selling property in India while living abroad sounds as simple as finding a buyer, negotiating a price, signing a few documents, and bringing your money home. Whether you've inherited a property, purchased it years ago, or simply decided it's time to move on, the process can be far more complicated than you might imagine. We learned this firsthand, encountering unexpected challenges, costly delays, and complexities we never anticipated. That's precisely why we created this course to share what we wish we had known before getting started, help you avoid unnecessary headaches, and equip you with the knowledge to navigate the entire journey with greater confidence. Why learn the hard way when you can learn from our experience?",
-          "When we began selling a residential property in India while living in the United States, we thought we knew what to expect. We quickly realized how much we didn't know. Every time we approached the finish line, another unexpected requirement surfaced, often taking days or even weeks to resolve. Finding reliable answers, navigating time zone differences, and coordinating with multiple parties from thousands of miles away made the experience considerably more challenging. This course brings together the valuable lessons we learned along the way, helping you anticipate potential roadblocks, save valuable time, and approach your property sale better prepared. Imagine how much easier the journey could be if you knew what to expect before you even began."
+          "Selling property in India while living abroad sounds as simple as finding a buyer, negotiating a price, signing a few documents, and bringing your money home. Whether you've inherited a property, purchased it years ago, or simply decided it's time to move on, the process can be far more complicated than you might imagine. We learned this firsthand, encountering unexpected challenges, costly delays, and complexities we never anticipated. That's precisely why we created this course to share what we wish we had known before getting started.",
+          "When we began selling a residential property in India while living in the United States, we thought we knew what to expect. We quickly realized how much we didn't know. Every time we approached the finish line, another unexpected requirement surfaced, often taking days or even weeks to resolve. Finding reliable answers, navigating time zone differences, and coordinating with multiple parties from thousands of miles away made the experience considerably more challenging. This course brings together the valuable lessons we learned along the way."
         ],
-        "previewImage": "https://learn-ui-development.s3.us-east-1.amazonaws.com/config/courses/mobile/thumbnails/m-selling-property-in-india.jpg"
+        "previewImage": "https://learn-ui-production.s3.us-east-1.amazonaws.com/config/courses/mobile/thumbnails/m-selling-property-in-india.jpg"
       },
       "price": 99.99,
       "revenueCat": {
         "playStoreProductID": "selling_property_india",
         "appStoreProductID": "selling_property_india"
       },
-      "thumbnail": "https://learn-ui-development.s3.us-east-1.amazonaws.com/config/courses/thumbnails/selling-property-in-india.jpg",
+      "thumbnail": "https://learn-ui-production.s3.us-east-1.amazonaws.com/config/courses/thumbnails/selling-property-in-india.jpg",
       "previewUrl": "https://player.vimeo.com/video/1252466004",
       "pageUrl": "https://products.snowpal.com/p/selling-property-in-india-from-abroad",
       "lastModified": "2026-12-10",
