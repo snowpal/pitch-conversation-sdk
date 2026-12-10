@@ -1981,14 +1981,14 @@
           "Buying a home is probably one of the largest financial decisions you will ever make. Whether you are spending $400,000, $800,000, or $1.5 million, there’s a good chance you will spend weeks, perhaps months, looking at properties, comparing prices, visiting open houses, and trying to figure out whether you are making the right decision.",
           "We explore the practical details that often get overlooked: mortgage choices, agent commissions, inspections, financing contingencies, negotiating offers, maintenance expenses, neighborhood research, appreciation, property layouts, and much more. The course draws on our own experiences buying homes, researching properties, evaluating trade-offs, and learning what we wish we had known earlier."
         ],
-        "previewImage": "https://learn-ui-development.s3.us-east-1.amazonaws.com/config/courses/mobile/thumbnails/m-home-buying-checklist.png"
+        "previewImage": "https://learn-ui-production.s3.us-east-1.amazonaws.com/config/courses/mobile/thumbnails/m-home-buying-checklist.png"
       },
       "price": 59.99,
       "revenueCat": {
         "playStoreProductID": "home_buying_checklist",
         "appStoreProductID": "home_buying_checklist"
       },
-      "thumbnail": "https://learn-ui-development.s3.us-east-1.amazonaws.com/config/courses/thumbnails/home-buying-checklist.jpg",
+      "thumbnail": "https://learn-ui-production.s3.us-east-1.amazonaws.com/config/courses/thumbnails/home-buying-checklist.jpg",
       "previewUrl": "https://player.vimeo.com/video/1250118109",
       "pageUrl": "https://products.snowpal.com/p/homebuying-101-the-25-point-guide",
       "lastModified": "2026-11-25",
@@ -2028,6 +2028,75 @@
         "home buying",
         "hidden cost",
         "mortgage"
+      ]
+    },
+    {
+      "id": "INV110",
+      "name": "Selling Property in India from Abroad: From First Ad to Final Wire Transfer",
+      "title": "You own a property in India. Perhaps you inherited it, purchased it years ago, or simply decided it is time to sell and move your money elsewhere. (Length: 185 minutes)",
+      "description": "Learn how to sell property in India as an NRI, navigate taxes and legal paperwork, open an NRO account, and transfer sale proceeds abroad.",
+      "mobile": {
+        "descriptions": [
+          "Selling property in India while living abroad sounds as simple as finding a buyer, negotiating a price, signing a few documents, and bringing your money home. Whether you've inherited a property, purchased it years ago, or simply decided it's time to move on, the process can be far more complicated than you might imagine. We learned this firsthand, encountering unexpected challenges, costly delays, and complexities we never anticipated. That's precisely why we created this course to share what we wish we had known before getting started, help you avoid unnecessary headaches, and equip you with the knowledge to navigate the entire journey with greater confidence. Why learn the hard way when you can learn from our experience?",
+          "When we began selling a residential property in India while living in the United States, we thought we knew what to expect. We quickly realized how much we didn't know. Every time we approached the finish line, another unexpected requirement surfaced, often taking days or even weeks to resolve. Finding reliable answers, navigating time zone differences, and coordinating with multiple parties from thousands of miles away made the experience considerably more challenging. This course brings together the valuable lessons we learned along the way, helping you anticipate potential roadblocks, save valuable time, and approach your property sale better prepared. Imagine how much easier the journey could be if you knew what to expect before you even began."
+        ],
+        "previewImage": "https://learn-ui-development.s3.us-east-1.amazonaws.com/config/courses/mobile/thumbnails/m-selling-property-in-india.jpg"
+      },
+      "price": 99.99,
+      "revenueCat": {
+        "playStoreProductID": "selling_property_india",
+        "appStoreProductID": "selling_property_india"
+      },
+      "thumbnail": "https://learn-ui-development.s3.us-east-1.amazonaws.com/config/courses/thumbnails/selling-property-in-india.jpg",
+      "previewUrl": "https://player.vimeo.com/video/1252466004",
+      "pageUrl": "https://products.snowpal.com/p/selling-property-in-india-from-abroad",
+      "lastModified": "2026-12-10",
+      "chapters": [
+        {
+          "title": "Chapter 1",
+          "description": "Chennai Real Estate, Property Ads & Property Guru",
+          "url": "https://player.vimeo.com/video/1252463220?h=96e6bad758"
+        },
+        {
+          "title": "Chapter 2",
+          "description": "Property Showings & Real Estate Agents",
+          "url": "https://player.vimeo.com/video/1252463217?h=07d8285c93"
+        },
+        {
+          "title": "Chapter 3",
+          "description": "Finding Buyers, Real Estate Brokers, & Property Documents",
+          "url": "https://player.vimeo.com/video/1252463218?h=a3a3d9a861"
+        },
+        {
+          "title": "Chapter 4",
+          "description": "Property Pricing, India Property Taxes & Currency Conversion",
+          "url": "https://player.vimeo.com/video/1252463219?h=a1158f3d70"
+        },
+        {
+          "title": "Chapter 5",
+          "description": "India Property Registration, Power of Attorney, & Property Sale Documents",
+          "url": "https://player.vimeo.com/video/1252463979?h=f8c16ec055"
+        },
+        {
+          "title": "Chapter 6",
+          "description": "NRI Banking, Indian Tax Forms, & NRI Accounts",
+          "url": "https://player.vimeo.com/video/1252465250?h=9632e68d40"
+        },
+        {
+          "title": "Chapter 7",
+          "description": "E-Verification, Digital Signature Certificate, & Bureaucracy",
+          "url": "https://player.vimeo.com/video/1252465605?h=1fbd1204f3"
+        }
+      ],
+      "labels": [
+        "real estate",
+        "NRI banking",
+        "NRI property sale"
+      ],
+      "tags": [
+        "real estate",
+        "NRI banking",
+        "NRI property sale"
       ]
     },
     {
